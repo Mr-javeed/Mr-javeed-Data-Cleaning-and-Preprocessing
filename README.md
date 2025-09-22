@@ -1,0 +1,2 @@
+# Mr-javeed-Data-Cleaning-and-Preprocessing
+Clean and prepare a raw dataset (with nulls, duplicates, inconsistent formats).
